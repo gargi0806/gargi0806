@@ -26,6 +26,14 @@ Computer Science Engineering student specializing in **Cloud Computing**, intere
 - **[Mood & Music Recommendation System](https://github.com/gargi0806/MOOD-MUSIC-RECOMMENDATION-SYSTEM-AIML-PROJECT)** — Experiment combining facial emotion detection and text sentiment with music recommendations.
 - **[Cloth Swap App](https://github.com/gargi0806)** — Sustainability-focused clothing exchange concept.
 
+## Engineering Portfolio — Practice & Research Companions
+
+- **[Terraform AWS Cost Optimization](https://github.com/gargi0806/terraform-aws-cost-optimization)** — Research companion with Terraform infrastructure, resource tagging and a tested cost-comparison utility. No cloud resources deployed.
+- **[Engineering Labs](https://github.com/gargi0806/engineering-labs)** — Hands-on portfolio demos covering a FastAPI incident-management backend, authentication, Docker, Kubernetes manifests, CI/CD, Prometheus/Grafana configuration, Linux health checks, QA automation, a Lex-style chatbot and recovery simulation.
+- **[Household Energy Classifier](https://github.com/gargi0806/household-energy-classifier)** — Reproducible Random Forest classification exercise with synthetic data, evaluation metrics and automated tests.
+
+These are documented practice implementations and research companions, not production deployments or recovered original research code. Validation limits are recorded in each repository.
+
 ## Certifications & Experience
 
 - AWS re/Start Graduate
